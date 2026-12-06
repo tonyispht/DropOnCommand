@@ -35,7 +35,6 @@ h2{font-size:clamp(2rem,6vw,3rem);margin-bottom:1.5rem}
 .btn{display:inline-block;background:var(--amber);color:#140c00;font-weight:800;font-size:1.2rem;text-decoration:none;padding:1.1rem 2.5rem;border-radius:4px}
 .btn:hover{background:#fbbf24}
 a:focus-visible,video:focus-visible{outline:3px solid #fff;outline-offset:3px}
-#note{margin:1rem 0 0;min-height:1.6em}
 footer{border-top:1px solid #222c45;padding:2rem 0 3rem;color:var(--mute);font-size:.9rem;text-align:center}
 @media(max-width:38rem){.inside li{grid-template-columns:1fr}header{padding-top:3rem}}
 @media(prefers-reduced-motion:reduce){h1 span{animation:none}}
@@ -73,21 +72,10 @@ Your browser can't play this video.
 <section class="buy" id="buy">
 <div class="price">$100</div>
 <p>21-page PDF field manual, digital download</p>
-<a class="btn" id="buyBtn" href="#buy">Get the manual</a>
-<p id="note" role="status"></p>
+<a class="btn" href="https://payhip.com/b/Ge1xg">Get the manual</a>
 </section>
 
 <footer>Results vary from person to person. This manual is not medical or therapeutic training.</footer>
 </main>
-<script>
-// Paste your checkout link between the quotes.
-var CHECKOUT_URL = "";
-var btn = document.getElementById("buyBtn");
-if (CHECKOUT_URL) { btn.href = CHECKOUT_URL; btn.target = "_blank"; btn.rel = "noopener"; }
-else btn.addEventListener("click", function (e) {
-  e.preventDefault();
-  document.getElementById("note").textContent = "Checkout opens soon.";
-});
-</script>
 </body>
 </html>
